@@ -1,1 +1,0 @@
-# Solar-Power-Output-Forecasting
